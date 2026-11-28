@@ -69,33 +69,28 @@ The upstream set is an **industry** NewGRF. This is a re-cut of its artwork as
 2. Animation frames that shipped in the upstream PNG sheets but were never
    referenced are now used: the 22-frame crawler sequence in `MLPT.png`, the
    20 rocket-on-pad plus 20 ramp cells in `PAD.png` rows 1–5, and the sliding-shutter
-    variants on `VAB.png`
-   row 1.
+    variants on `VAB.png` row 1.
 4. New sprites `MLPT-empty.png` , `PAD-empty.png` and `PAD-launch.png`were added.
 5. Object-menu class names and descriptions are new.
-6. Not included from upstream: Rare Earth Metal Mine, Sand Pit.
+6.Not included from upstream: Rare Earth Metal Mine, Sand Pit. The "Rocket Fuel Factory" strings in
+  the upstream language file never had an industry definition or artwork, so there was nothing to convert.
 
 ## Licence
 
 **GNU General Public License v3.0 or later** — <https://www.gnu.org/licenses/gpl-3.0.html>
 
 - **Artwork**: © 2019 Erato Nysiad, from the Apollo Rocket Industry Set
-- **Object code / animation sequencing / build scripts / translations**: © 2026 Yujing
+- **Launch sprite sheet (`PAD-launch.png`), Object code / animation sequencing / build scripts / translations**: © 2026 Yujing
 
 Full legal text, the upstream attribution block and the complete list of
-changes: [LICENSE.txt](LICENSE.txt).
+changes: [LICENSE](LICENSE).
 
 **Source code** (required by GPL v3 §6 and by BaNaNaS TOS §1.3):
 <https://github.com/Yujing233/Yujing-s-Space-Set>
 
-The upstream set's compiled description string still reads "CC BY-NC 4.0",
-while the author's release post declares GPL v3. This set follows the release
-post — see LICENSE.txt §2 for the full note.
-
 ## Credits
 
 - **Artwork**: Erato (Erato Nysiad) — *Apollo Rocket Industry Set 1.0*, 16 July 2019
-- **Object code, animation sequencing, tooling**: Yujing
 - **Inherited upstream credits**: the makers of OpenGFX (primary-industry
   graphics), andythenorth and WoozyDragon4018 (barge), and Gwyd, jfs, Eddi and
   Andrew350 (thanks). The barge and primary-industry sprites are not used here.
