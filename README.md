@@ -1,15 +1,13 @@
 # Yujing-s-Space-Set
 **English** | [简体中文](README.zh-CN.md)
 
-# Yujing's Space Set
-
 The **Apollo Rocket Industry Set** rebuilt as *placeable objects* for OpenTTD.
 
 This NewGRF gives you the same buildings in AIRS as objects: you place them wherever you like, and one of them — the Launch Complex — runs a full animated launch rollout on a timer.
 
-Artwork © 2019 **Erato Nysiad**, from the Apollo Rocket Industry Set, used and
-modified under the **GNU General Public License v3**. Object code and animation
-sequencing © 2026 **Yujing**, also GPL v3. See [LICENSE.txt](LICENSE.txt).
+- **Artwork**: © 2019 Erato Nysiad, from the Apollo Rocket Industry Set
+- **Launch sprite sheet (`PAD-launch.png`), object code, animation
+  sequencing, build scripts, translations**: © 2026 Yujing
 
 ---
 
