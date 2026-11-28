@@ -81,7 +81,7 @@ python tools/make_license.py --fetch
 - **发射精灵图（`PAD-launch.png`）、物体代码 / 动画时序 / 构建脚本 / 翻译**：
   © 2026 Yujing
 
-法律全文、上游署名声明块与完整改动清单见 [LICENSE](LICENSE)。
+法律全文见 [LICENSE](LICENSE)。
 
 **源代码**（GPL v3 §6 与 BaNaNaS TOS §1.3 的要求）：
 <https://github.com/Yujing233/Yujing-s-Space-Set>
