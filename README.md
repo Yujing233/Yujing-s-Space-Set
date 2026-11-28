@@ -82,8 +82,7 @@ The upstream set is an **industry** NewGRF. This is a re-cut of its artwork as
 - **Artwork**: © 2019 Erato Nysiad, from the Apollo Rocket Industry Set
 - **Launch sprite sheet (`PAD-launch.png`), Object code / animation sequencing / build scripts / translations**: © 2026 Yujing
 
-Full legal text, the upstream attribution block and the complete list of
-changes: [LICENSE](LICENSE).
+Full legal text: [LICENSE](LICENSE).
 
 **Source code** (required by GPL v3 §6 and by BaNaNaS TOS §1.3):
 <https://github.com/Yujing233/Yujing-s-Space-Set>
