@@ -88,7 +88,7 @@ Full legal text, the upstream attribution block and the complete list of
 changes: [LICENSE.txt](LICENSE.txt).
 
 **Source code** (required by GPL v3 §6 and by BaNaNaS TOS §1.3):
-<https://github.com/YOUR-ACCOUNT/yujing-space-set>
+<https://github.com/Yujing233/Yujing-s-Space-Set>
 
 The upstream set's compiled description string still reads "CC BY-NC 4.0",
 while the author's release post declares GPL v3. This set follows the release
