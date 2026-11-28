@@ -70,9 +70,9 @@ The upstream set is an **industry** NewGRF. This is a re-cut of its artwork as
    referenced are now used: the 22-frame crawler sequence in `MLPT.png`, the
    20 rocket-on-pad plus 20 ramp cells in `PAD.png` rows 1–5, and the sliding-shutter
     variants on `VAB.png` row 1.
-4. New sprites `MLPT-empty.png` , `PAD-empty.png` and `PAD-launch.png`were added.
-5. Object-menu class names and descriptions are new.
-6.Not included from upstream: Rare Earth Metal Mine, Sand Pit. The "Rocket Fuel Factory" strings inthe upstream language file never had an industry definition or artwork, so there was nothing to convert.
+3. New sprites `MLPT-empty.png` , `PAD-empty.png` and `PAD-launch.png`were added.
+4. Object-menu class names and descriptions are new.
+5.Not included from upstream: Rare Earth Metal Mine, Sand Pit. The "Rocket Fuel Factory" strings inthe upstream language file never had an industry definition or artwork, so there was nothing to convert.
 
 ## Licence
 
