@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# nmlc sprite cache
+.nmlcache/
+
+# BaNaNaS upload package, assembled by tools/make_dist.py
+dist/
+
+# scratch output from tools/cut_pad.py
+pad_cells/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

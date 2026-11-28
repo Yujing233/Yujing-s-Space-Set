@@ -1,0 +1,112 @@
+YUJING'S SPACE SET -- COPYRIGHT NOTICE AND LICENCE
+===================================================
+
+Yujing's Space Set ("this set") is a NewGRF for OpenTTD that rebuilds the
+buildings of the Apollo Rocket Industry Set as placeable objects.
+
+This set is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+This set is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR
+A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+The full text of version 3 of the GNU General Public License follows at the end
+of this file.  If it is missing, see <https://www.gnu.org/licenses/gpl-3.0.txt>.
+
+
+1. COPYRIGHT HOLDERS
+--------------------
+
+Artwork (the sprite sheets in this package, and every sprite derived from
+them): Copyright (C) 2019 Erato (Erato Nysiad), from the Apollo Rocket Industry
+Set, released under the GNU General Public License version 3.
+
+Object code, animation sequencing, build scripts and language files:
+Copyright (C) 2026 Yujing.
+
+The Apollo Rocket Industry Set in turn credits:
+    Coding:                                  Erato
+    Graphics, other:                         Erato
+    Graphics, primary industries:            the makers of OpenGFX
+    Graphics, barge:                         andythenorth and WoozyDragon4018
+    Special thanks:                          Gwyd, jfs, Eddi, Andrew350
+
+The barge and the primary-industry sprites are not used in this set; they are
+listed because the upstream work credits them.
+
+
+2. WHAT THIS SET IS DERIVED FROM
+--------------------------------
+
+Upstream: "Apollo Rocket Industry Set" version 1.0, released 16 July 2019 by
+Erato (Erato Nysiad), published on the Transport Tycoon Forums and on BaNaNaS.
+Licence declared by the author in the release post:
+"License: This project is licensed under GPL v3."
+Source archive distributed by the author: "Apollo Source.rar".
+
+A note on the upstream licence statement: the description string compiled into
+the upstream GRF (STR_GRF_DESC) still reads "License: CC BY-NC 4.0".  This set
+follows the author's explicit release-post declaration of GPL v3, which is the
+licence under which the source archive was offered and which permits the
+redistribution and modification carried out here.  Anyone re-using the upstream
+artwork directly is advised to read both statements.
+
+
+3. CHANGES MADE TO THE UPSTREAM MATERIAL
+----------------------------------------
+
+1. The industries were converted into placeable objects.  Where upstream used
+   an industry `tilelayout`, this set uses an object of the same footprint with
+   an explicit `relative_coord` for each tile.
+2. The Launch Complex (upstream: 17 separate industry tiles, one carrying a
+   17-frame door animation) was merged into a single 3x7 object driven by a
+   253-step animation cycle: side doors, main door, crawler roll-out, hold,
+   lift-off, empty crawler return, door closing.
+3. Animation frames that shipped in the upstream PNG sheets but were never
+   referenced by upstream code were put to use: the 22-frame crawler sequence
+   in MLPT.png, the 20 rocket-on-pad cells and 20 ramp cells in PAD.png rows
+   1-5, the 8 lift-off frames in PAD-launch.png, and the sliding-shutter
+   variants on VAB.png row 1.
+4. Two new sprite sheets were derived by erasing the rocket from existing
+   cells, so that the crawler can drive back empty: MLPT-empty.png and
+   PAD-empty.png.
+5. PAD-launch.png was re-quantised to the OpenTTD palette, because the file as
+   distributed used a PNG palette that nmlc rejects.  43 of its 44 colours were
+   mapped to an identical palette entry; one colour was approximated to the
+   nearest entry.
+6. Object-menu class names, the object names and their descriptions, the
+   cover title tiles, and the English and Simplified Chinese translations are
+   new; upstream had none of these.
+7. Not carried over from upstream: the Rare Earth Metal Mine, the Sand Pit,
+   and the unused Rocket Fuel Plant strings and sprites.
+
+
+4. WHY THIS IS A SEPARATE PACKAGE
+---------------------------------
+
+The salt-evaporator pond objects by the same author are not part of this set.
+Their artwork comes from AXIS: Another Xtreme Industry Set, which is released
+under GPL v2 only.  GPL v2 and GPL v3 are not compatible with each other, so
+the two bodies of artwork cannot be combined into a single compiled GRF.  They
+are distributed as two separate NewGRFs, which also matches the BaNaNaS
+requirement that a package contain exactly one .grf.
+
+
+5. SOURCE CODE
+--------------
+
+The complete corresponding source for this set -- the sprite sheets, the Python
+generators that emit the .nml, the language files and this notice -- is
+available from the project's public repository.  See the README for the current
+URL.  Under GPL v3 section 6, if you received this set as a compiled GRF, the
+source is available from that same location.
+
+To rebuild from source:
+
+    python gen_space_objects.py
+    nmlc -l lang --default-lang=english.lng yujing_space_set.nml
+
+Requires Python 3, Pillow, and NML (nmlc) 0.8.0 or newer.

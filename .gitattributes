@@ -1,0 +1,13 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Sprite sheets and the compiled NewGRF are binary
+*.png binary
+*.grf binary
+
+# Keep the sources LF so nmlc and diffing behave the same everywhere.
+# .lng must stay UTF-8 without BOM; nmlc reads it with the system code page
+# otherwise and fails on the BOM.
+*.nml text eol=lf
+*.lng text eol=lf
+*.py text eol=lf

@@ -1,0 +1,24 @@
+##grflangid 0x01
+
+# Main NewGRF title and description
+STR_GRF_NAME :Yujing's Space Set
+STR_GRF_DESC :{YELLOW}The Apollo Rocket Industry Set rebuilt as placeable objects. {}{WHITE}Seven multi-tile space-industry buildings, plus a Launch Complex where the assembly building, the crawler and the launch pad run a complete rollout and lift-off once per game cycle. {}{YELLOW}Licence: GNU General Public License v3 or later. {}Artwork (C) 2019 Erato Nysiad, from the Apollo Rocket Industry Set, used under GPL v3. {}Object code and animation sequencing (C) 2026 Yujing, also GPL v3. {}Full licence text, change list and source code: see LICENSE.txt and README in the package. {}Source: https://github.com/YOUR-ACCOUNT/yujing-space-set
+
+# Object class names
+STR_COVER_CLASS :{YELLOW}Yujing's Space Set
+STR_APOL_CLASS  :    Apollo
+
+# --- Cover column -----------------------------------------------------------
+STR_OBJ_COVER_1 :Cover "YUJING'S"
+STR_OBJ_COVER_2 :Cover "SPACE"
+STR_OBJ_COVER_3 :Cover "SET"
+STR_OBJ_COVER_4 :Cover (blank)
+
+# --- Apollo industries ------------------------------------------------------
+STR_OBJ_ELEC                    :Electronics Factory
+STR_OBJ_SILC                    :Chemical Purification Plant
+STR_OBJ_RENG                    :Rocket Engine Factory
+STR_OBJ_LNDR                    :Lander Factory
+STR_OBJ_APOL                    :Spacecraft Factory
+STR_OBJ_RSTG                    :Rocket Factory
+STR_OBJ_LNCX                    :Launch Complex

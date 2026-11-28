@@ -1,0 +1,24 @@
+##grflangid 0x56
+
+# Main NewGRF title and description
+STR_GRF_NAME :Yujing's Space Set
+STR_GRF_DESC :{YELLOW}把 Apollo Rocket Industry Set 的产业重建为可放置的物体。{}{WHITE}七个多格航天产业建筑，外加一座发射中心：总装大楼、运输车与发射台每个游戏周期走完一轮完整的出库与升空流程。{}{YELLOW}许可：GNU 通用公共许可证第三版或更高版本（GPL v3 or later）。{}美术：(C) 2019 Erato Nysiad，取自 Apollo Rocket Industry Set，依 GPL v3 使用。{}物体代码与动画时序：(C) 2026 Yujing，同样以 GPL v3 发布。{}完整许可文本、修改清单与源码见包内 LICENSE.txt 与 README。{}源码地址：https://github.com/YOUR-ACCOUNT/yujing-space-set
+
+# Object class names
+STR_COVER_CLASS :{YELLOW}Yujing's Space Set
+STR_APOL_CLASS  :    阿波罗
+
+# --- Cover column -----------------------------------------------------------
+STR_OBJ_COVER_1 :封面“YUJING'S”
+STR_OBJ_COVER_2 :封面“SPACE”
+STR_OBJ_COVER_3 :封面“SET”
+STR_OBJ_COVER_4 :封面（空白）
+
+# --- Apollo industries ------------------------------------------------------
+STR_OBJ_ELEC                    :电子工厂
+STR_OBJ_SILC                    :化学提纯厂
+STR_OBJ_RENG                    :火箭引擎工厂
+STR_OBJ_LNDR                    :登陆器工厂
+STR_OBJ_APOL                    :飞船工厂
+STR_OBJ_RSTG                    :火箭工厂
+STR_OBJ_LNCX                    :发射中心

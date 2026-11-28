@@ -32,30 +32,50 @@
 
 ## 安装
 
-1. 把 `dist/yujing_space_set.grf` 复制到 OpenTTD 的 `newgrf` 目录
+1. 把 `yujing_space_set.grf` 复制到 OpenTTD 的 `newgrf` 目录
    （Linux 是 `~/.local/share/openttd/newgrf`，Windows 是
-   `Documents/OpenTTD/newgrf`）。
+   `Documents/OpenTTD/newgrf`）。从 BaNaNaS 安装的话这一步已经自动完成。
 2. 打开 OpenTTD：**NewGRF Settings → Add**，选中本套件，应用。
 3. 进游戏后打开**物体**工具栏，选 *Yujing's Space Set* 这一栏，建筑在
    **Apollo** 子栏目下。
 
+## 仓库结构
+
+```
+gfx/                      图集（每张 PNG 对应一座建筑或一种特效）
+lang/                     english.lng、chinese_simplified.lng
+scripts/                  生成 .nml 的构建脚本
+  gen_space_objects.py      驱动脚本：封面栏 + 七个物体
+  gen_apollo_objects.py     精灵表与发射中心的时序生成
+  make_cover.py             绘制 gfx/cover.png（物体选单标题砖）
+tools/                    维护用工具，构建时不需要
+  make_dist.py              组装 dist/ 里的 BaNaNaS 上传包
+  fetch_license.py          更新 LICENSE 里的 GPL v3 原文
+  fix_palette.py            把被重新量化的 PNG 映射回 OpenTTD 调色板
+  cut_pad.py                把图集切成带编号的单元格便于核对
+yujing_space_set.nml      自动生成 —— 见 scripts/，请勿手改
+yujing_space_set.grf      编译产物
+```
+
 ## 从源码构建
 
 依赖：Python 3、[Pillow](https://python-pillow.org/)、
-[NML](https://github.com/OpenTTD/nml)（`nmlc` 0.8.0 或更新）。
+[NML](https://github.com/OpenTTD/nml)（`nmlc` 0.8.0 或更新）。以下命令都在仓库
+根目录执行：
 
 ```sh
-python gen_space_objects.py
+python scripts/gen_space_objects.py
 nmlc -l lang --default-lang=english.lng yujing_space_set.nml
 ```
 
-这会从 PNG 图集重新生成 `yujing_space_set.nml`，并编译成
-`yujing_space_set.grf`。
+第一条从 `gfx/` 里的 PNG 图集重新生成 `yujing_space_set.nml`，第二条把它编译成
+`yujing_space_set.grf`。**不要手改 `.nml`**——每次构建都会被覆盖。
 
-重新生成许可证文件（NOTICE 声明块 + GNU GPL v3 全文）：
+组装 BaNaNaS 上传包（`dist/` 里放一个 `.grf` 加 `readme.txt`、`license.txt`、
+`changelog.txt`）：
 
 ```sh
-python tools/make_license.py --fetch
+python tools/make_dist.py
 ```
 
 ## 相对上游 Apollo Rocket Industry Set 的改动
@@ -66,7 +86,7 @@ python tools/make_license.py --fetch
 2. 上游 PNG 图集里编好却从未被引用的动画帧现在用上了：`MLPT.png` 里 22 帧的
    运输车序列、`PAD.png` 第 1–5 行的 20 格「火箭就位」加 20 格坡道，以及
    `VAB.png` 第 1 行的滑动闸门变体。
-3. 新增精灵 `MLPT-empty.png`、`PAD-empty.png` 和 `PAD-launch.png`。
+3. 新增精灵 `MLPT-empty.png`（空载运输车）、`PAD-empty.png` 和 `PAD-launch.png`。
 4. 物体选单的栏目名与描述为新增。
 5. 未收录上游的：稀土矿（Rare Earth Metal Mine）、沙坑（Sand Pit）。上游语言文件里的
    “Rocket Fuel Factory”只有名称字符串，从来没有产业定义也没有美术，没有东西
@@ -81,7 +101,8 @@ python tools/make_license.py --fetch
 - **发射精灵图（`PAD-launch.png`）、物体代码 / 动画时序 / 构建脚本 / 翻译**：
   © 2026 Yujing
 
-法律全文见 [LICENSE](LICENSE)。
+[LICENSE](LICENSE) 是未经改动的 GPL v3 原文；[NOTICE](NOTICE) 载有上游署名与本
+套件的完整改动清单。
 
 **源代码**（GPL v3 §6 与 BaNaNaS TOS §1.3 的要求）：
 <https://github.com/Yujing233/Yujing-s-Space-Set>
