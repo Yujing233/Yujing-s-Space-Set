@@ -68,12 +68,12 @@ The upstream set is an **industry** NewGRF. This is a re-cut of its artwork as
    cycle.
 2. Animation frames that shipped in the upstream PNG sheets but were never
    referenced are now used: the 22-frame crawler sequence in `MLPT.png`, the
-   20 rocket-on-pad plus 20 ramp cells in `PAD.png` rows 1–5, the 8 lift-off
-   frames in `PAD-launch.png`, and the sliding-shutter variants on `VAB.png`
+   20 rocket-on-pad plus 20 ramp cells in `PAD.png` rows 1–5, and the sliding-shutter
+    variants on `VAB.png`
    row 1.
-3. New sprites `MLPT-empty.png` , `PAD-empty.png` and `PAD-launch.png`were added.
-4. Object-menu class names and descriptions are new.
-5. Not included from upstream: Rare Earth Metal Mine, Sand Pit.
+4. New sprites `MLPT-empty.png` , `PAD-empty.png` and `PAD-launch.png`were added.
+5. Object-menu class names and descriptions are new.
+6. Not included from upstream: Rare Earth Metal Mine, Sand Pit.
 
 ## Licence
 
