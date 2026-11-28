@@ -84,18 +84,8 @@ artwork directly is advised to read both statements.
    and the unused Rocket Fuel Plant strings and sprites.
 
 
-4. WHY THIS IS A SEPARATE PACKAGE
----------------------------------
 
-The salt-evaporator pond objects by the same author are not part of this set.
-Their artwork comes from AXIS: Another Xtreme Industry Set, which is released
-under GPL v2 only.  GPL v2 and GPL v3 are not compatible with each other, so
-the two bodies of artwork cannot be combined into a single compiled GRF.  They
-are distributed as two separate NewGRFs, which also matches the BaNaNaS
-requirement that a package contain exactly one .grf.
-
-
-5. SOURCE CODE
+4. SOURCE CODE
 --------------
 
 The complete corresponding source for this set -- the sprite sheets, the Python
@@ -106,7 +96,7 @@ source is available from that same location.
 
 To rebuild from source:
 
-    python gen_space_objects.py
+    python scripts/gen_space_objects.py
     nmlc -l lang --default-lang=english.lng yujing_space_set.nml
 
 Requires Python 3, Pillow, and NML (nmlc) 0.8.0 or newer.

@@ -1,10 +1,8 @@
 """Build "Yujing's Space Set" -- the Apollo industries as placeable objects.
 
-This is the GPL v3 half of the earlier combined package.  The salt
-evaporator ponds were split out because their artwork is GPL v2 only (AXIS),
-and GPL v2 cannot be combined with GPL v3 in one compiled GRF.
+Run from the repository root:
 
-    python gen_space_objects.py
+    python scripts/gen_space_objects.py
     nmlc -l lang --default-lang=english.lng yujing_space_set.nml
 
 Outputs yujing_space_set.nml; copy the resulting .grf into dist/ for upload.

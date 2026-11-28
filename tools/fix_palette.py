@@ -12,8 +12,8 @@ nmlc refuses the file with:
     nmlc ERROR: Image file "xxx.png": Palette is not recognized as a valid palette.
 
 This script rewrites <target.png> so it carries *exactly* the palette of a
-known-good reference sheet -- by default ``salt_evaporator_1.png``, which nmlc
-accepts -- while keeping every pixel the same colour.  Each source colour is
+known-good reference sheet -- by default ``gfx/PAD.png``, which nmlc accepts --
+while keeping every pixel the same colour.  Each source colour is
 matched to its exact palette entry when possible and to the nearest entry
 otherwise.
 
