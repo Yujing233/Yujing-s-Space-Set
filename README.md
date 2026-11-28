@@ -72,8 +72,7 @@ The upstream set is an **industry** NewGRF. This is a re-cut of its artwork as
     variants on `VAB.png` row 1.
 4. New sprites `MLPT-empty.png` , `PAD-empty.png` and `PAD-launch.png`were added.
 5. Object-menu class names and descriptions are new.
-6.Not included from upstream: Rare Earth Metal Mine, Sand Pit. The "Rocket Fuel Factory" strings in
-  the upstream language file never had an industry definition or artwork, so there was nothing to convert.
+6.Not included from upstream: Rare Earth Metal Mine, Sand Pit. The "Rocket Fuel Factory" strings inthe upstream language file never had an industry definition or artwork, so there was nothing to convert.
 
 ## Licence
 
