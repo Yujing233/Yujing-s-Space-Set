@@ -15,3 +15,10 @@ pad_cells/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# DSH workspace state
+.dsh-code-index/
+.agents/
+
+# Release build output
+release/

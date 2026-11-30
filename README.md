@@ -34,6 +34,17 @@ Steps 4 and 7 use two sprite variants: `MLPT.png` / `PAD.png` for the loaded
 crawler, `MLPT-empty.png` / `PAD-empty.png` for the empty one. The lift-off
 frames come from `PAD-launch.png`.
 
+## Download
+
+Download the latest
+[release](https://github.com/Yujing233/Yujing-s-Space-Set/releases/latest):
+
+- `yujing_space_set.grf` — the compiled NewGRF.
+- `Yujings-Space-Set-1.0.zip` — the same GRF plus `readme.txt`, `license.txt`
+  and `changelog.txt` (the BaNaNaS upload package).
+- `Yujings-Space-Set-1.0-source.zip` — the complete buildable source, required
+  by GPL v3 §6.
+
 ## Installation
 
 1. Copy `yujing_space_set.grf` into your OpenTTD `newgrf` folder

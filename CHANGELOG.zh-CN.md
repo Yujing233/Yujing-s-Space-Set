@@ -3,7 +3,7 @@
 *Yujing's Space Set* 的所有重要变更都记录在这里。
 格式遵循 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)。
 
-## [1.0] — 2026-11-28
+## [1.0] — 2026-11-30
 
 首个公开版本。
 

@@ -30,6 +30,16 @@
 第 4 步和第 7 步用两套精灵：装载状态用 `MLPT.png` / `PAD.png`，空车状态用
 `MLPT-empty.png` / `PAD-empty.png`。升空帧来自 `PAD-launch.png`。
 
+## 下载
+
+从最新 [Release](https://github.com/Yujing233/Yujing-s-Space-Set/releases/latest)
+下载：
+
+- `yujing_space_set.grf` —— 编译好的 NewGRF。
+- `Yujings-Space-Set-1.0.zip` —— 同一个 GRF，外加 `readme.txt`、`license.txt`
+  和 `changelog.txt`（BaNaNaS 上传包）。
+- `Yujings-Space-Set-1.0-source.zip` —— 完整可构建源码（GPL v3 §6 要求）。
+
 ## 安装
 
 1. 把 `yujing_space_set.grf` 复制到 OpenTTD 的 `newgrf` 目录
